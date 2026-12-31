@@ -28,6 +28,24 @@ const talks: YearGroup[] = [
     year: "2026",
     talks: [
       {
+        title: "Green tests, broken design: formal verification 101",
+        eventUrl: "https://www.aicamp.ai/event/eventdetails/W2026121821",
+        venue: "Enterprise AI Showcase — AICamp with Paytm and Snowflake",
+        location: "Bengaluru, India",
+        date: "Dec 19, 2026",
+        image: "/talks/img/aicamp-bangalore-2026.jpg",
+        description:
+          "A small refund flow passes all of its tests, yet a client retry combined with a slow payment provider credits the customer twice. Tests walk the paths someone thought of; a model checker walks every state, checks the rule in each, and hands back the trace that breaks it. A Quint model of the flow finds the double refund in about a second, and the trace count explodes while the state count stays small.",
+        links: [
+          {
+            label: "Slides",
+            url: "https://docs.google.com/presentation/d/e/2PACX-1vRMuZOjLpIQCRf7a7SJrWrAtkcrwYqQxPUV7PKpdsPUID4EMY08ICcEXNLWngxX869vhMdJMlO_iNZZ/pub?start=false&loop=true&delayms=60000",
+          },
+          { label: "Demo", url: "https://itsnoobj.github.io/green-tests-broken-design-formal-verification-101/" },
+          { label: "Repo", url: "https://github.com/itsnoobj/green-tests-broken-design-formal-verification-101" },
+        ],
+      },
+      {
         title: "How do we build reliable agents and ship with confidence? Evals and silent failure in production agents",
         eventUrl: "https://www.ai-india.ai/",
         venue: "AI India",
